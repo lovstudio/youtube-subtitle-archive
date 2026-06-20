@@ -1,0 +1,2 @@
+# Backend (fetch.py / serve.py) depends only on the Python stdlib + yt-dlp.
+yt-dlp>=2025.1.1

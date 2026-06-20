@@ -1,0 +1,19 @@
+# deps / build
+web/node_modules/
+web/dist/
+web/tsconfig.tsbuildinfo
+node_modules/
+
+# legacy / generated client snapshot is committed (web/src/snapshot.json) for offline demo;
+# the unused legacy file is not
+web/src/data.json
+
+# python
+__pycache__/
+*.pyc
+
+# os
+.DS_Store
+
+# exported static pages (regenerate with: python3 fetch.py export --project <id>)
+output/
